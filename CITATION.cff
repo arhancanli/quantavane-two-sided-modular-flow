@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this paper or the programs, please cite them as below."
+title: "Modular flow on one side and on both sides of a horizon"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-24
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-two-sided-modular-flow"
+references:
+  - type: article
+    title: "Generalized entropy for general subregions in quantum gravity"
+    authors:
+      - family-names: Jensen
+        given-names: Kristan
+      - family-names: Sorce
+        given-names: Jonathan
+      - family-names: Speranza
+        given-names: Antony J.
+    year: 2023
+    url: "https://arxiv.org/abs/2306.01837"
+  - type: article
+    title: "Non-existence of isometry-invariant Hadamard states for a Kruskal black hole in a box and for massless fields on 1+1 Minkowski spacetime with a uniformly accelerating mirror"
+    authors:
+      - family-names: Kay
+        given-names: Bernard S.
+      - family-names: Lupo
+        given-names: Umberto
+    year: 2016
+    url: "https://arxiv.org/abs/1502.06582"
